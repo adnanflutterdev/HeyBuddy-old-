@@ -46,3 +46,5 @@ app.*.map.json
 
 # Server key code
 server_key.dart
+config.bat
+node_modules
